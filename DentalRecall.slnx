@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".env" />
+    <File Path=".env.example" />
+    <File Path=".gitignore" />
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Folder Name="/scr/">
+    <Project Path="src/DentalRecall.Application/DentalRecall.Application.csproj" />
+    <Project Path="src/DentalRecall.Domain/DentalRecall.Domain.csproj" />
+    <Project Path="src/DentalRecall.Infraestructure/DentalRecall.Infraestructure.csproj" />
+    <Project Path="src/DentalRecall.WebAPI/DentalRecall.WebAPI.csproj" />
+  </Folder>
+</Solution>

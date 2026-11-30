@@ -1,0 +1,23 @@
+# Archivos de compilación de Visual Studio
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2026
+.vs/
+*.user
+*.suo
+
+# Base de datos local (¡NUNCA subas esto!)
+*.db
+*.sqlite
+*.mdf
+*.ldf
+
+# Configuraciones locales (Tus contraseñas)
+appsettings.Development.json
+appsettings.Local.json
+
+# Docker
+*.env

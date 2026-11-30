@@ -1,0 +1,6 @@
+@DentalRecall.WebAPI_HostAddress = http://localhost:5075
+
+GET {{DentalRecall.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
