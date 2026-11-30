@@ -51,7 +51,20 @@ builder.Services.AddOpenApi();
 
 builder.Services.AddControllers();
 
+// 5. Configuración de CORS para permitir solicitudes desde Angular
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAngular", policy =>
+    {
+        policy.WithOrigins("http://localhost:4200")
+                .AllowAnyHeader()
+                .AllowAnyMethod();
+    });
+});
+
 var app = builder.Build();
+
+app.UseCors("AllowAngular"); // Aplicar la política de CORS
 
 using (var scope = app.Services.CreateScope())
 {
