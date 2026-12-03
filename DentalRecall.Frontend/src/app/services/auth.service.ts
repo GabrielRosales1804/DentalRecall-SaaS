@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class AuthService {
-  private apiUrl = 'http://localhost:8080/api'; 
+  private apiUrl = '/api';
 
   constructor(private http: HttpClient) { }
 
@@ -17,6 +17,10 @@ export class AuthService {
 
   getPatients(): Observable<any> {
     return this.http.get(`${this.apiUrl}/Patients`);
+  }
+
+  createPatient(patient: any): Observable<any> {
+    return this.http.post(`${this.apiUrl}/Patients`, patient);
   }
 
   saveToken(token: string) {

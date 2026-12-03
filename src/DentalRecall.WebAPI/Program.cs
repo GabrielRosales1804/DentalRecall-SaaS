@@ -91,5 +91,10 @@ app.UseHttpsRedirection();
 app.UseAuthentication(); // Importante para el JWT
 app.UseAuthorization();
 app.MapControllers();
+// Servir archivos estáticos (Angular)
+app.UseDefaultFiles();
+app.UseStaticFiles();
+// Si no se encuentra un archivo, redirigir a index.html para que Angular maneje las rutas
+app.MapFallbackToFile("index.html");
 
 app.Run();
